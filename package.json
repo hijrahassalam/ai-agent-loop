@@ -1,0 +1,35 @@
+{
+  "name": "ai-agent-loop",
+  "version": "1.0.0",
+  "description": "Guardrailed agentic execution engine — loop detection, token budgets, step limits, graceful degradation.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "ai-agent-loop": "./bin/cli.js"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./loop": "./src/loop.js",
+    "./guards": "./src/guards.js",
+    "./budget": "./src/budget.js"
+  },
+  "scripts": {
+    "test": "node --test src/**/*.test.js",
+    "lint": "node --check src/**/*.js"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "llm",
+    "tool-calling",
+    "guardrails",
+    "loop-detection",
+    "token-budget",
+    "mimo",
+    "autonomous"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
